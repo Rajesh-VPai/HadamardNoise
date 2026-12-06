@@ -1,0 +1,14 @@
+Path= 
+Length = 50
+ROWSDOE =50
+LEVELS = 0
+STATSMOREDATAFACTOR(Not Used) = 1
+UseLevelsFromFile [Values(True,False)]= true
+UseLevelsFromArray [Values(True,False)]= false
+UseFullFactorial [Values(True,False)]= true
+ClassicTaguchiAlg [Values(True,False)](Not Valid for Noise)= false
+HasNoise [Values(True,False)]= false
+Regression[Values(True,False)]= True
+Interactive[Values(True,False)]= False
+GenHadamardProduct[Values(True,False)]= False
+GenDeterminant[Values(True,False)]= False

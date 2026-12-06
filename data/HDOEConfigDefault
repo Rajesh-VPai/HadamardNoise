@@ -1,0 +1,30 @@
+Path= data\ 
+UseScalar [Values(True,False)]= False
+UseLargeNumbers [Values(True,False)]= False(True(False))
+ength(Columns/Factors)(Overall Permutations =Levels^Length)=7(6(5(4(3(2(50(0(1(2(1000(4(100(100(1000)) ))))))))))))
+ROWSDOE (1 + Sigma((i=1 to NV) (Li-1)) : Tip: Use ROWSDOERecommended ) =30(20(10(100(900(16(90(100(90))))))))
+LEVELS [Values(Any Integer)=6(5(4(3(2(5))))))
+UseLEVELS [Values(True,False)]=True
+STATSMOREDATAFACTOR(Not Used) = 1 
+AliasCorrectionDepthMax[Values(Any Decimal of ROWSDOE e.g 0 to 1)]=0.33(0.90)
+UseLevelsFromFile [Values(True,False)](Remember to Update DOEColumninputLevelSignalNormal in data\LevelValues Folder )= False
+UseLevelsFromArray [Values(True,False)](Remember to Update Array InitLevels in Code)= False
+UseFullFactorial [Values(True,False)]= True
+ClassicTaguchiAlg [Values(True,False)](Not Valid for Noise)=False
+HasNoise [Values(True,False)]= True
+Regression[Values(True,False)]= False
+Interactive[Values(True,False)]= False
+GenHadamardProduct[Values(True,False)]= False
+GenDeterminant[Values(True,False)]= False
+NoDups [Values(True,False)]=True
+ForceValueTo1 [Values(True,False)]= True(False(True))
+ForceGenerateArray [Values(True,False)]= True(False(True(False)))
+ForceGenerateDOELatinNoDups [Values(True,False)]= False(True(False(True)))
+PrintArrayToFile [Values(True,False)= True(False)
+PrintArrayToScreen [Values(True,False)= True(False(True(False(False))))
+ShowDuplicatesAliasesOnScreen [Values(True,False)]= True(False)
+ShowStrengthDataAnalysisOnScreen [Values(True,False)]= True(False(True(False)))
+ShowMinLevelMaxLeveOnScreen [Values(True,False)]= False(True(False))
+UsePEFT [Values(True,False)]= False(True)
+PEFTlow[Values(Any Decimal of ROWSDOE e.g 0 to 1)]=0.0005
+PEFTHigh[Values(Any Decimal of ROWSDOE e.g 0 to 1)]=0.02
