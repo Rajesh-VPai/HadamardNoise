@@ -1,4 +1,4 @@
-# README.md for HadamardNoise
+# HadamardNoise
 
 # This is a public domain Software under CC0 & UniLicence
 
